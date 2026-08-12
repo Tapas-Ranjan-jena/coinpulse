@@ -12,7 +12,7 @@ const Header = () => {
     return(
         <div className="main-container inner">
             <Link href="/">
-            <Image src="logo.svg" alt="coinPulse logo" width={132} height={40}/>
+            <Image src="/logo.svg" alt="coinPulse logo" width={132} height={40}/>
             </Link>
 
             <nav>
